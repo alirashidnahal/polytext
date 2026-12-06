@@ -29,7 +29,7 @@
         "ext-mbstring": "*",
         "ext-zip": "*",
         "dompdf/dompdf": "^3.1",
-        "league/csv": "^9.27",
+        "league/csv": "^9.30",
         "phpoffice/phpspreadsheet": "^5.10",
         "phpoffice/phpword": "^1.4.0",
         "smalot/pdfparser": "^2.13",
